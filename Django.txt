@@ -1,0 +1,43 @@
+Django:Introduction
+Django was invented by Lawrence Journal-World in 2003, to meet the short deadlines in the newspaper and at the same time meeting the demands of experienced web developers.
+
+Django is a high-level Python web framework that encourages rapid development and clean, pragmatic design. Built by experienced developers, it takes care of much of the hassle of web development, so you can focus on writing your app without needing to reinvent the wheel. It’s free and open source.
+. Django is a back-end server side web framework.
+. Django is free, open source and written in Python.
+. Django makes it easier to build web pages using Python.
+
+Django emphasizes reusability of components, also referred to as DRY (Don't Repeat Yourself), and comes with ready-to-use features like login system, database connection and CRUD operations (Create Read Update Delete).
+
+How does Django Work?
+Django follows the MVT design pattern (Model View Template).
+. Model - The data you want to present, usually data from a database.
+. View - A request handler that returns the relevant template and content - based on the request from the user.
+. Template - A text file (like an HTML file) containing the layout of the web page, with logic on how to display the data.
+
+Model:
+The model provides data from the database.
+In Django, the data is delivered as an Object Relational Mapping (ORM), which is a technique designed to make it easier to work with databases
+The most common way to extract data from a database is SQL. One problem with SQL is that you have to have a pretty good understanding of the database structure to be able to work with it.
+The models are usually located in a file called models.py.
+
+View:
+A view is a function or method that takes http requests as arguments, imports the relevant model(s), and finds out what data to send to the template, and returns the final result.
+The views are usually located in a file called views.py.
+
+Template:
+A template is a file where you describe how the result should be represented.
+Templates are often .html files, with HTML code describing the layout of a web page, but it can also be in other file formats to present other results, but we will concentrate on .html files.
+Django uses standard HTML to describe the layout, but uses Django tags to add logic
+Example:
+<h1>My Homepage</h1>
+
+<p>My name is {{ firstname }}.</p>
+
+So, What is Going On?
+When you have installed Django and created your first Django web application, and the browser requests the URL, this is basically what happens:
+. Django receives the URL, checks the urls.py file, and calls the view that matches the URL.
+. The view, located in views.py, checks for relevant models.
+. The models are imported from the models.py file.
+. The view then sends the data to a specified template in the template folder.
+. The template contains HTML and Django tags, and with the data it returns finished HTML content back to the browser.
+

@@ -1,0 +1,27 @@
+Maze Runner
+-Developed problem-solving and logical thinking through a maze game.
+-Academic Concept learnt Pathfinding, Logical Thinking
+
+SWEEPER BOT
+-Learnt about automated sweeping mechanisms and their applications.
+-Academic Concept learnt area and perimeter 
+
+BUMP BOT
+-Explored obstacle detection and avoidance mechanisms in robots
+-Academic Concept learnt movement and distance 
+
+Dobby Robot
+-Interactive robot with multiple movements
+-Academic Concept learnt Mechanical linkages, motor-driven limbs, design of motion control in humanoid robots
+
+Elevator
+-Vertical movement and load lifting
+-Pulley-based lifting systems; understanding vertical transport; counterweights
+
+WELCOME ROBOT
+-Understand robotic interactions and automated welcoming systems.
+-Academic Concept learnt coordinates, patterns, and spatial reasoning
+
+Space Invader
+-Understand motion and collision detection through a space adventure game.
+-Academic Concept learnt Coordinate Geometry, Angles
